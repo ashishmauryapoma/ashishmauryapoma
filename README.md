@@ -133,8 +133,8 @@ Open to collaboration and interesting development opportunities.
 
 <p align="center">
 <a href="https://linkedin.com/in/ashishmauryapoma"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://instagram.com/ashish_maurya________"><img src="https://img.shields.io/badge/Instagram-172554?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://x.com/ashishmauryapoma"><img src="https://img.shields.io/badge/X-09090B?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://instagram.com/ashishmauryapoma"><img src="https://img.shields.io/badge/Instagram-172554?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://x.com/ashishmauryapom"><img src="https://img.shields.io/badge/X-09090B?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://ashishmauryapoma.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://github.com/ashishmauryapoma"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
